@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>احمِ نفسك على الإنترنت</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:28px 16px;background:linear-gradient(135deg,#0f172a,#172554);color:#f8fafc;font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+main{width:min(100%,620px);margin:35px auto;padding:28px 22px;background:#1e293b;border:1px solid #334155;border-radius:20px;box-shadow:0 18px 45px #0004;text-align:center}
+.shield{font-size:42px}
+h1{color:#7dd3fc;margin:8px 0 14px}
+p{color:#e2e8f0}
+button{margin:18px 0;padding:13px 22px;border:0;border-radius:12px;background:#0284c7;color:white;font-size:17px;font-weight:bold;cursor:pointer}
+button:focus-visible{outline:3px solid #facc15;outline-offset:3px}
+#tips{display:none;margin-top:12px;padding:16px;background:#0f172a;border-radius:14px;text-align:right}
+#tips li{margin:8px 0}
+footer{margin-top:20px;color:#94a3b8;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<div class="shield" aria-hidden="true">🛡️</div>
+<h1>احمِ نفسك على الإنترنت</h1>
+<p>مرحبًا بك في صفحة التوعية بأمان الروابط.</p>
+<p>تعرّف على خطوات بسيطة تساعدك على حماية هاتفك وبياناتك من الروابط المشبوهة.</p>
+<button type="button" id="showTips" aria-expanded="false" aria-controls="tips">عرض نصائح الحماية</button>
+<section id="tips" aria-label="نصائح الحماية">
+<h2>نصائح مهمة</h2>
+<ul>
+<li>لا تفتح الروابط المجهولة أو التي تصلك من مصادر غير موثوقة.</li>
+<li>افحص عنوان الموقع وتأكد من كتابته بشكل صحيح قبل إدخال أي معلومات.</li>
+<li>لا تشارك كلمات المرور أو رموز التحقق مع أي شخص.</li>
+<li>فعّل المصادقة الثنائية لحساباتك المهمة.</li>
+<li>حدّث نظام الهاتف والتطبيقات باستمرار.</li>
+<li>إذا شككت في رابط، لا تضغط عليه؛ ادخل إلى الموقع بكتابة عنوانه بنفسك.</li>
+</ul>
+</section>
+<footer>صفحة تعليمية للتوعية بالأمن الرقمي. لا تجمع أي بيانات شخصية ولا تتعقب الزوار.</footer>
+</main>
+<script>
+const button=document.getElementById('showTips');
+const tips=document.getElementById('tips');
+button.addEventListener('click',()=>{
+const isOpen=tips.style.display==='block';
+tips.style.display=isOpen?'none':'block';
+button.setAttribute('aria-expanded',String(!isOpen));
+button.textContent=isOpen?'عرض نصائح الحماية':'إخفاء النصائح';
+});
+</script>
+</body>
+</html>
